@@ -1,5 +1,45 @@
 window.ESUPO_NEWS = [
   {
+    "id": "news-after-school-career-2026-11-28",
+    "date": "2026-11-19",
+    "category": "event",
+    "title": "「放課後eスポーツ 就活編」を開催します",
+    "titleParts": ["「放課後eスポーツ", " 就活編」を", "開催します"],
+    "summary": "「採る前に、組め。」11月28日（土）、大阪で学生と企業の担当者がチームメイトになる就活イベントを開催します。",
+    "summaryParts": ["「採る前に、組め。」", "11月28日（土）、", "大阪で学生と", "企業の担当者が", "チームメイトになる", "就活イベントを", "開催します。"],
+    "image": "assets/news-after-school-career-2026-11-28.webp",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageFit": "contain",
+    "alt": "放課後eスポーツ 就活編の告知。「採る前に、組め。」11月28日19時から大阪で開催。",
+    "body": [
+      {
+        "heading": "面接の前に、まずはチームメイトに",
+        "headingParts": ["面接の前に、", "まずはチームメイトに"],
+        "text": "当日は企業の紹介を聞いたあと、学生と企業の担当者が同じチームでゲームに挑みます。作戦を相談したり、困った仲間に声をかけたり。一緒にプレイするなかで、履歴書や面接だけでは見えにくい、お互いの人柄に触れられる時間です。"
+      },
+      {
+        "text": "交流時間には、チームの枠を越えて話せます。ほかのチームの担当者にも、普段の仕事や職場の雰囲気など、気になることを聞いてみてください。"
+      },
+      {
+        "heading": "開催日時・会場",
+        "text": "2026年11月28日（土）19:00〜22:00。会場はRISE GAMING BASE OSAKA（大阪市北区南扇町2-7）です。",
+        "textParts": ["2026年11月28日（土）", "19:00〜22:00。", "会場は", "RISE GAMING BASE OSAKA", "（大阪市北区南扇町2-7）です。"]
+      },
+      {
+        "heading": "参加申込",
+        "text": "学生の定員は8名です。参加をご希望の方は、下のボタンからお申し込みください。",
+        "textParts": ["学生の定員は8名です。", "参加をご希望の方は、", "下のボタンから", "お申し込みください。"]
+      },
+      {
+        "text": "主催：合同会社えーすぽ／企画：e surprise／協力：Regal Rise",
+        "textParts": ["主催：合同会社えーすぽ", "／企画：e surprise", "／協力：Regal Rise"]
+      }
+    ],
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSegKjwPqIjw5W2uorf2E0YwqABHgba4CgVVpwuaMClIrxvYDA/viewform",
+    "urlLabel": "参加を申し込む"
+  },
+  {
     "id": "news-ideathon-report-2026-08-09",
     "date": "2026-10-23",
     "category": "event",

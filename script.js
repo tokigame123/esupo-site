@@ -184,7 +184,7 @@
       copy.append(articleBody);
     }
     if (item.url) {
-      const link = document.createElement('a'); link.className = 'inline-link'; link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = /^https:\/\/(?:www\.)?(?:x\.com|twitter\.com)\//.test(item.url) ? 'Xの告知を見る' : '詳細ページを見る'; link.append(icon('arrow-up-right')); copy.append(link);
+      const link = document.createElement('a'); link.className = 'inline-link'; link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = item.urlLabel || (/^https:\/\/(?:www\.)?(?:x\.com|twitter\.com)\//.test(item.url) ? 'Xの告知を見る' : '詳細ページを見る'); link.append(icon('arrow-up-right')); copy.append(link);
     }
     dialogContent.replaceChildren(image,copy);
     refreshIcons();
